@@ -262,21 +262,22 @@ footer img{
         justify-content: center;
         align-content: center;
         background-color: #153055;
-        height: 40vh;
-        margin-bottom: 0px;
+        /* height: 40vh; */
+        /* margin-bottom: 0px; */
        
 
         
     }
    
     .show-case h1{
-        font-size: 3.5rem;
+        font-size: 2.5rem;
         text-align: center;
-        padding-top: 100px;
+        padding-top: 200px;
     }
     .show-case-item p{
         font-size: 1rem;
         text-align: center;
+        margin: 20px;
     }
     .show-case-item button{
         
@@ -319,4 +320,17 @@ footer img{
         
         border-radius: 10px;
     }
+    footer{
+        display: flex;
+        flex-direction: row;
+        /* padding: 30px; */
+        gap: 60px;
+    }
+    footer img{
+        padding: 10px;
+        width: 30%;
+    }
+    .contact{
+        
+        }
 }
